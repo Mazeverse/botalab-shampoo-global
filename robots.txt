@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://botalab-shampoo-global.vercel.app/sitemap.xml
